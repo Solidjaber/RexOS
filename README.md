@@ -1,3 +1,6 @@
+![RexOS Logo](logo.png)
+
+# RexOS
 RexOS
 
 A new experience for old devices.
